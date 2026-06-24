@@ -46,8 +46,9 @@ By exploring this project, a beginner will learn how to connect all these pieces
 | Name | Role | GitHub |
 |------|------|--------|
 | *Nikita Huslystyi* | Team Lead / Developer | [NikitaHuslystyi](https://github.com/NikitaHuslystyi) |
+| *Polina Reva* | Developer | [polinareva](https://github.com/polinareva) |  
 | *Nazar Gorcahkov* | Developer | [NazarTechnicNew](https://github.com/NazarTechnicNew) |
-| *Polina Reva* | Developer | [polinareva](https://github.com/polinareva) |
+
 ---
 
 ## 📁 File Structure
@@ -263,8 +264,9 @@ The entire UI uses a warm yellow-to-blue gradient that shifts between day and ni
 | Ім'я | Роль | GitHub |
 |------|------|--------|
 | *Нікіта Гуслистий* | Тімлід / Розробник | [NikitaHuslystyi](https://github.com/NikitaHuslystyi) |
-| *Назар Горчаков* | Розробник | [NazarTechnicNew](https://github.com/NazarTechnicNew) |
 | *Поліна Рева* | Розробник | [polinareva](https://github.com/polinareva)  |
+| *Назар Горчаков* | Розробник | [NazarTechnicNew](https://github.com/NazarTechnicNew) |
+
 ---
 
 ## 📁 Структура файлів
@@ -348,7 +350,7 @@ Weather Project/
 1. **Клонуйте репозиторій**
 
    ```bash
-   git clone https://github.com/NikitaHuslystyi/Weather_Project.git
+   git clone https://github.com/polinareva/weather-project.git
    cd Weather_Project
    ```
 
